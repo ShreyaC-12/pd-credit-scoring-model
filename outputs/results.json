@@ -1,0 +1,44 @@
+{
+  "rows_after_cleaning": 32574,
+  "default_rate": 0.2182,
+  "features_used": [
+    "person_income",
+    "person_emp_length",
+    "loan_amnt",
+    "loan_percent_income",
+    "person_home_ownership",
+    "loan_intent",
+    "cb_person_default_on_file"
+  ],
+  "IV": {
+    "loan_percent_income": 0.707,
+    "person_income": 0.475,
+    "person_home_ownership": 0.388,
+    "cb_person_default_on_file": 0.172,
+    "loan_intent": 0.091,
+    "loan_amnt": 0.069,
+    "person_emp_length": 0.045,
+    "person_age": 0.006,
+    "cb_person_cred_hist_length": 0.003
+  },
+  "train_AUC": 0.8146,
+  "test_AUC": 0.8101,
+  "test_Gini": 0.6202,
+  "test_KS": 0.4667,
+  "coefficients": {
+    "person_income": -0.854,
+    "person_emp_length": -0.137,
+    "loan_amnt": -1.144,
+    "loan_percent_income": -0.75,
+    "person_home_ownership": -0.861,
+    "loan_intent": -1.172,
+    "cb_person_default_on_file": -1.063
+  },
+  "observed_default_rate_by_score_band": {
+    "Very low risk": 0.036,
+    "Low": 0.097,
+    "Medium": 0.138,
+    "Very high risk": 0.589,
+    "High": 0.23
+  }
+}
